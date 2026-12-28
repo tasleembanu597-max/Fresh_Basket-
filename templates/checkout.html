@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Checkout</h1><div class="card"><h2>Delivery address</h2>{% for a in addresses %}<p><b>{{a.name}}</b><br>{{a.address}}, {{a.city}} — {{a.pincode}}</p>{% else %}<p>Add a delivery address from your account before placing an order.</p>{% endfor %}</div>{% endblock %}

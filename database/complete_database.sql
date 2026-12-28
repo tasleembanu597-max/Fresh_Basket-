@@ -1,0 +1,19 @@
+-- Run from SQLcl or SQL*Plus while connected to the intended Oracle schema.
+@01_users.sql
+@02_customers.sql
+@03_admins.sql
+@04_categories.sql
+@05_products.sql
+@06_inventory.sql
+@07_cart.sql
+@08_cart_items.sql
+@09_orders.sql
+@10_order_items.sql
+@11_payments.sql
+@12_delivery_addresses.sql
+@13_reviews.sql
+@14_feedback.sql
+@15_relationships.sql
+@16_sample_data.sql
+@17_grocery_500_data.sql
+@18_data_sync.sql
